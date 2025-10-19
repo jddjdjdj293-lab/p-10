@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wymsa\\source\\repos\\P5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E73946DC-DE34-E26E-C93B-A0BB41CDF588}|P5.2\\P5.2.vcxproj|C:\\Users\\wymsa\\source\\repos\\P5\\P5.2\\P5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E73946DC-DE34-E26E-C93B-A0BB41CDF588}|P5.2\\P5.2.vcxproj|solutionrelative:P5.2\\P5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CA7914-12DE-5580-6AF5-4020F4BE1AE7}|P5\\P5.vcxproj|C:\\Users\\wymsa\\source\\repos\\P5\\P5\\P5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B1CA7914-12DE-5580-6AF5-4020F4BE1AE7}|P5\\P5.vcxproj|solutionrelative:P5\\P5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CA7914-12DE-5580-6AF5-4020F4BE1AE7}|P5\\P5.vcxproj|C:\\Users\\wymsa\\source\\repos\\P5\\P5\\pch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B1CA7914-12DE-5580-6AF5-4020F4BE1AE7}|P5\\P5.vcxproj|solutionrelative:P5\\pch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1CA7914-12DE-5580-6AF5-4020F4BE1AE7}|P5\\P5.vcxproj|C:\\Users\\wymsa\\source\\repos\\P5\\P5\\AssemblyInfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B1CA7914-12DE-5580-6AF5-4020F4BE1AE7}|P5\\P5.vcxproj|solutionrelative:P5\\AssemblyInfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "P5.2.cpp",
+              "DocumentMoniker": "C:\\Users\\wymsa\\source\\repos\\P5\\P5.2\\P5.2.cpp",
+              "RelativeDocumentMoniker": "P5.2\\P5.2.cpp",
+              "ToolTip": "C:\\Users\\wymsa\\source\\repos\\P5\\P5.2\\P5.2.cpp",
+              "RelativeToolTip": "P5.2\\P5.2.cpp",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T10:13:15.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cpp",
+              "DocumentMoniker": "C:\\Users\\wymsa\\source\\repos\\P5\\P5\\AssemblyInfo.cpp",
+              "RelativeDocumentMoniker": "P5\\AssemblyInfo.cpp",
+              "ToolTip": "C:\\Users\\wymsa\\source\\repos\\P5\\P5\\AssemblyInfo.cpp",
+              "RelativeToolTip": "P5\\AssemblyInfo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T10:12:41.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "pch.cpp",
+              "DocumentMoniker": "C:\\Users\\wymsa\\source\\repos\\P5\\P5\\pch.cpp",
+              "RelativeDocumentMoniker": "P5\\pch.cpp",
+              "ToolTip": "C:\\Users\\wymsa\\source\\repos\\P5\\P5\\pch.cpp",
+              "RelativeToolTip": "P5\\pch.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T10:12:38.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "P5.cpp",
+              "DocumentMoniker": "C:\\Users\\wymsa\\source\\repos\\P5\\P5\\P5.cpp",
+              "RelativeDocumentMoniker": "P5\\P5.cpp",
+              "ToolTip": "C:\\Users\\wymsa\\source\\repos\\P5\\P5\\P5.cpp",
+              "RelativeToolTip": "P5\\P5.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T10:05:57.606Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
